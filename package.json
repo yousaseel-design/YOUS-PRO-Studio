@@ -1,0 +1,235 @@
+{
+  "name": "yous-pro-studio",
+  "productName": "YOUS-PRO Studio",
+  "version": "6.0.1",
+  "description": "YOUS-PRO Studio 6.0.1 — Hybrid Media Engine (CPU + GPU, Arabic-first)",
+  "main": "dist/main/main.js",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.main.json && tsc -p tsconfig.renderer.json && node scripts/copy-static.mjs",
+    "typecheck": "tsc -p tsconfig.main.json --noEmit && tsc -p tsconfig.renderer.json --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test \"dist-test/tests/*.test.js\"",
+    "start": "npm run build && electron .",
+    "smoke": "npm run build && electron . --smoke-test",
+    "build:trial": "npm run build && node scripts/build-trial.mjs",
+    "icon": "node scripts/generate-icon.mjs",
+    "sbom": "node scripts/sbom.mjs",
+    "pack:dir": "npm run build && node scripts/dist.mjs dir",
+    "dist:linux": "npm run build && node scripts/dist.mjs linux",
+    "dist:win": "npm run build && node scripts/dist.mjs win",
+    "build:win:release": "powershell -ExecutionPolicy Bypass -File scripts/build-windows.ps1",
+    "verify:win-package": "node scripts/verify-windows-package.mjs",
+    "dist:mac": "npm run build && node scripts/dist.mjs mac",
+    "build:native": "cmake -S native -B native/build -DCMAKE_BUILD_TYPE=Release && cmake --build native/build --config Release -j4",
+    "test:native": "ctest --test-dir native/build -C Release --output-on-failure",
+    "bench:engine": "node scripts/bench-engine60.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "typescript": "^7.1.2"
+  },
+  "author": {
+    "name": "YOUS-PRO"
+  },
+  "build": {
+    "appId": "com.youspro.studio",
+    "productName": "YOUS-PRO Studio",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**",
+      "package.json"
+    ],
+    "asar": true,
+    "compression": "normal",
+    "artifactName": "YOUS-PRO-Studio-${version}-${os}-${arch}-unsigned.${ext}",
+    "fileAssociations": [
+      {
+        "ext": "youspro",
+        "name": "YOUS-PRO Studio Project",
+        "description": "YOUS-PRO Studio project file",
+        "mimeType": "application/x-youspro-project",
+        "role": "Editor"
+      }
+    ],
+    "extraResources": [
+      {
+        "from": "assets",
+        "to": "assets",
+        "filter": [
+          "shapes/**/*.png",
+          "fonts/**",
+          "README.md"
+        ]
+      },
+      {
+        "from": "docs/THIRD-PARTY-LICENSES.md",
+        "to": "THIRD-PARTY-LICENSES.md"
+      },
+      {
+        "from": "docs/SBOM.json",
+        "to": "SBOM.json"
+      },
+      {
+        "from": "third-party/ffmpeg",
+        "to": "third-party/ffmpeg",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "tar.gz",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "category": "AudioVideo",
+      "icon": "build/icons",
+      "mimeTypes": [
+        "application/x-youspro-project"
+      ],
+      "synopsis": "Professional video editor (Arabic-first)",
+      "description": "YOUS-PRO Studio 6.0.1 — multi-track video editing, Arabic text and transcription, motion elements, effects, color, audio, keyframes, tracking, stabilization and captions.",
+      "syncDesktopName": true,
+      "extraResources": [
+        {
+          "from": "vendor/ffmpeg/linux-x64",
+          "to": "ffmpeg/linux-x64",
+          "filter": [
+            "**/*"
+          ]
+        },
+        {
+          "from": "native/bin/linux-x64",
+          "to": "native/linux-x64",
+          "filter": [
+            "**/*"
+          ]
+        },
+        {
+          "from": "vendor/whisper/linux-x64",
+          "to": "whisper/linux-x64",
+          "filter": [
+            "**/*"
+          ]
+        }
+      ]
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "extraResources": [
+        {
+          "from": "vendor/ffmpeg/windows-x64",
+          "to": "ffmpeg/windows-x64",
+          "filter": [
+            "**/*"
+          ]
+        },
+        {
+          "from": "native/bin/win32-x64",
+          "to": "native/win32-x64",
+          "filter": [
+            "**/*"
+          ]
+        },
+        {
+          "from": "vendor/whisper/win32-x64",
+          "to": "whisper/win32-x64",
+          "filter": [
+            "**/*"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "YOUS-PRO Studio",
+      "artifactName": "YOUS-PRO-Studio-${version}-${os}-${arch}-unsigned.${ext}"
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        }
+      ],
+      "icon": "build/icon.icns",
+      "category": "public.app-category.video",
+      "hardenedRuntime": true,
+      "gatekeeperAssess": false,
+      "entitlements": "build/entitlements.mac.plist",
+      "entitlementsInherit": "build/entitlements.mac.plist",
+      "notarize": false,
+      "extendInfo": {
+        "NSMicrophoneUsageDescription": "YOUS-PRO Studio uses the microphone only when you start voice-over recording."
+      },
+      "extraResources": [
+        {
+          "from": "vendor/ffmpeg/macos-${arch}",
+          "to": "ffmpeg/macos-${arch}",
+          "filter": [
+            "**/*"
+          ]
+        },
+        {
+          "from": "native/bin/darwin-${arch}",
+          "to": "native/darwin-${arch}",
+          "filter": [
+            "**/*"
+          ]
+        },
+        {
+          "from": "vendor/whisper/darwin-${arch}",
+          "to": "whisper/darwin-${arch}",
+          "filter": [
+            "**/*"
+          ]
+        }
+      ]
+    },
+    "dmg": {
+      "artifactName": "YOUS-PRO-Studio-${version}-${os}-${arch}-unsigned.${ext}"
+    }
+  },
+  "desktopName": "com.youspro.studio.desktop"
+}
