@@ -1,0 +1,303 @@
+{
+  "at": "2026-12-23T15:56:52.665Z",
+  "platform": "linux",
+  "arch": "x64",
+  "native": "/home/hatch/workspace/projects/yous-pro-studio/v5/native/build/yous-engine",
+  "rows": [
+    {
+      "kind": "native",
+      "op": "color",
+      "width": 1920,
+      "height": 1080,
+      "frames": 60,
+      "threads": 1,
+      "ms": 106.503,
+      "fps": 563.36,
+      "simd": "avx2"
+    },
+    {
+      "kind": "native",
+      "op": "color",
+      "width": 1920,
+      "height": 1080,
+      "frames": 60,
+      "threads": 4,
+      "ms": 84.609,
+      "fps": 709.14,
+      "simd": "avx2"
+    },
+    {
+      "kind": "native",
+      "op": "blur",
+      "width": 1920,
+      "height": 1080,
+      "frames": 60,
+      "threads": 1,
+      "ms": 2119.719,
+      "fps": 28.31,
+      "simd": "avx2"
+    },
+    {
+      "kind": "native",
+      "op": "blur",
+      "width": 1920,
+      "height": 1080,
+      "frames": 60,
+      "threads": 4,
+      "ms": 2689.03,
+      "fps": 22.31,
+      "simd": "avx2"
+    },
+    {
+      "kind": "native",
+      "op": "blend",
+      "width": 1920,
+      "height": 1080,
+      "frames": 60,
+      "threads": 1,
+      "ms": 3615.237,
+      "fps": 16.6,
+      "simd": "avx2"
+    },
+    {
+      "kind": "native",
+      "op": "blend",
+      "width": 1920,
+      "height": 1080,
+      "frames": 60,
+      "threads": 4,
+      "ms": 4198.415,
+      "fps": 14.29,
+      "simd": "avx2"
+    },
+    {
+      "kind": "js",
+      "op": "color",
+      "width": 1920,
+      "height": 1080,
+      "frames": 20,
+      "threads": 1,
+      "ms": 642.9835570000014,
+      "fps": 31.10499449366161
+    },
+    {
+      "kind": "native",
+      "op": "color",
+      "width": 2560,
+      "height": 1440,
+      "frames": 40,
+      "threads": 1,
+      "ms": 143.782,
+      "fps": 278.2,
+      "simd": "avx2"
+    },
+    {
+      "kind": "native",
+      "op": "color",
+      "width": 2560,
+      "height": 1440,
+      "frames": 40,
+      "threads": 4,
+      "ms": 224.939,
+      "fps": 177.83,
+      "simd": "avx2"
+    },
+    {
+      "kind": "native",
+      "op": "blur",
+      "width": 2560,
+      "height": 1440,
+      "frames": 40,
+      "threads": 1,
+      "ms": 2581.179,
+      "fps": 15.5,
+      "simd": "avx2"
+    },
+    {
+      "kind": "native",
+      "op": "blur",
+      "width": 2560,
+      "height": 1440,
+      "frames": 40,
+      "threads": 4,
+      "ms": 3085.622,
+      "fps": 12.96,
+      "simd": "avx2"
+    },
+    {
+      "kind": "native",
+      "op": "blend",
+      "width": 2560,
+      "height": 1440,
+      "frames": 40,
+      "threads": 1,
+      "ms": 4254.798,
+      "fps": 9.4,
+      "simd": "avx2"
+    },
+    {
+      "kind": "native",
+      "op": "blend",
+      "width": 2560,
+      "height": 1440,
+      "frames": 40,
+      "threads": 4,
+      "ms": 5011.331,
+      "fps": 7.98,
+      "simd": "avx2"
+    },
+    {
+      "kind": "js",
+      "op": "color",
+      "width": 2560,
+      "height": 1440,
+      "frames": 20,
+      "threads": 1,
+      "ms": 1150.6510650000018,
+      "fps": 17.38146394537076
+    },
+    {
+      "kind": "native",
+      "op": "color",
+      "width": 3840,
+      "height": 2160,
+      "frames": 30,
+      "threads": 1,
+      "ms": 348.581,
+      "fps": 86.06,
+      "simd": "avx2"
+    },
+    {
+      "kind": "native",
+      "op": "color",
+      "width": 3840,
+      "height": 2160,
+      "frames": 30,
+      "threads": 4,
+      "ms": 352.322,
+      "fps": 85.15,
+      "simd": "avx2"
+    },
+    {
+      "kind": "native",
+      "op": "blur",
+      "width": 3840,
+      "height": 2160,
+      "frames": 30,
+      "threads": 1,
+      "ms": 4256.859,
+      "fps": 7.05,
+      "simd": "avx2"
+    },
+    {
+      "kind": "native",
+      "op": "blur",
+      "width": 3840,
+      "height": 2160,
+      "frames": 30,
+      "threads": 4,
+      "ms": 4792.554,
+      "fps": 6.26,
+      "simd": "avx2"
+    },
+    {
+      "kind": "native",
+      "op": "blend",
+      "width": 3840,
+      "height": 2160,
+      "frames": 30,
+      "threads": 1,
+      "ms": 7361.226,
+      "fps": 4.08,
+      "simd": "avx2"
+    },
+    {
+      "kind": "native",
+      "op": "blend",
+      "width": 3840,
+      "height": 2160,
+      "frames": 30,
+      "threads": 4,
+      "ms": 8189.258,
+      "fps": 3.66,
+      "simd": "avx2"
+    },
+    {
+      "kind": "js",
+      "op": "color",
+      "width": 3840,
+      "height": 2160,
+      "frames": 20,
+      "threads": 1,
+      "ms": 2830.3537920000017,
+      "fps": 7.066254422514254
+    }
+  ],
+  "hwEncoders": [
+    {
+      "encoder": "h264_nvenc",
+      "proven": false,
+      "ms": 98.90650099999766,
+      "error": "[out#0/null @ 0x566ce38f54c0] Nothing was written into output file, because at least one of its streams received no packets."
+    },
+    {
+      "encoder": "h264_qsv",
+      "proven": false,
+      "ms": 104.57047799999418,
+      "error": "[out#0/null @ 0x575db66fd4c0] Nothing was written into output file, because at least one of its streams received no packets."
+    },
+    {
+      "encoder": "h264_vaapi",
+      "proven": false,
+      "ms": 86.66943499999616,
+      "error": "Error parsing global options: Invalid argument"
+    }
+  ],
+  "nativeInfo": {
+    "engine": "yous-engine",
+    "version": "6.0.0",
+    "os": "linux",
+    "arch": "x86_64",
+    "logicalCores": 4,
+    "simd": "avx2",
+    "cpu": {
+      "sse2": true,
+      "avx2": true,
+      "avx512f": true,
+      "avx512bw": true,
+      "fma": true,
+      "neon": false
+    },
+    "hasDri": false,
+    "gpuEnvPresent": [],
+    "backends": [
+      {
+        "name": "cpu",
+        "available": true,
+        "reason": ""
+      },
+      {
+        "name": "cuda",
+        "available": false,
+        "reason": "not compiled: enable -DYOUS_WITH_CUDA=ON with the CUDA toolkit installed and an NVIDIA GPU present"
+      },
+      {
+        "name": "vulkan",
+        "available": false,
+        "reason": "not compiled: enable -DYOUS_WITH_VULKAN=ON with the Vulkan SDK installed and a Vulkan-capable GPU present"
+      },
+      {
+        "name": "metal",
+        "available": false,
+        "reason": "Metal is only available on Apple platforms (macOS/iOS)"
+      }
+    ]
+  },
+  "memory": {
+    "rss": 73400320,
+    "heapTotal": 9752576,
+    "heapUsed": 7489176,
+    "external": 4087372,
+    "arrayBuffers": 148548
+  }
+}
