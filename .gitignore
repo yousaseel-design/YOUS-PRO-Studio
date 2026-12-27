@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-test/
+release/
+vendor/
+*.log
+native/build/
+native/build-windows/
+*.blockmap
+.env
+*.pfx
+*.p12
