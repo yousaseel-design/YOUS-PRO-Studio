@@ -1,0 +1,964 @@
+{
+ "1280x720": {
+  "inner": [
+   1280,
+   720
+  ],
+  "panel": {
+   "w": 1264,
+   "h": 292,
+   "top": 424,
+   "bottom": 716
+  },
+  "scroll": {
+   "w": 1262,
+   "h": 227,
+   "top": 468,
+   "bottom": 695
+  },
+  "toolbar": {
+   "w": 1262,
+   "h": 43,
+   "top": 425,
+   "bottom": 468
+  },
+  "footer": {
+   "w": 1262,
+   "h": 20,
+   "top": 695,
+   "bottom": 715
+  },
+  "previewStage": {
+   "w": 710,
+   "h": 207,
+   "top": 113,
+   "bottom": 320
+  },
+  "trackHeadersW": 236,
+  "heads": [
+   {
+    "h": 48,
+    "top": 496,
+    "bottom": 544,
+    "name": "ترجمة",
+    "kind": "ترجمة",
+    "buttons": [
+     {
+      "label": "قفل «ترجمة»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-lock59"
+     },
+     {
+      "label": "إخفاء «ترجمة»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-hide59"
+     },
+     {
+      "label": "خصائص المسار «ترجمة»",
+      "pressed": null,
+      "w": 22,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-props59"
+     },
+     {
+      "label": "نقل «ترجمة» لأعلى",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «ترجمة» لأسفل",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "حذف المسار الفارغ «ترجمة»",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 48,
+    "top": 544,
+    "bottom": 592,
+    "name": "تعديل",
+    "kind": "تعديل",
+    "buttons": [
+     {
+      "label": "قفل «تعديل»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-lock59"
+     },
+     {
+      "label": "إخفاء «تعديل»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-hide59"
+     },
+     {
+      "label": "خصائص المسار «تعديل»",
+      "pressed": null,
+      "w": 22,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-props59"
+     },
+     {
+      "label": "نقل «تعديل» لأعلى",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «تعديل» لأسفل",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "حذف المسار الفارغ «تعديل»",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 48,
+    "top": 592,
+    "bottom": 640,
+    "name": "V2",
+    "kind": "فيديو",
+    "buttons": [
+     {
+      "label": "قفل «V2»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-lock59"
+     },
+     {
+      "label": "كتم «V2»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-mute59"
+     },
+     {
+      "label": "إخفاء «V2»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-hide59"
+     },
+     {
+      "label": "خصائص المسار «V2»",
+      "pressed": null,
+      "w": 22,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-props59"
+     },
+     {
+      "label": "نقل «V2» لأعلى",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «V2» لأسفل",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 48,
+    "top": 640,
+    "bottom": 688,
+    "name": "V1",
+    "kind": "فيديو",
+    "buttons": [
+     {
+      "label": "قفل «V1»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-lock59"
+     },
+     {
+      "label": "كتم «V1»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-mute59"
+     },
+     {
+      "label": "إخفاء «V1»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-hide59"
+     },
+     {
+      "label": "خصائص المسار «V1»",
+      "pressed": null,
+      "w": 22,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-props59"
+     },
+     {
+      "label": "نقل «V1» لأعلى",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «V1» لأسفل",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 42,
+    "top": 688,
+    "bottom": 730,
+    "name": "A1",
+    "kind": "صوت",
+    "buttons": [
+     {
+      "label": "قفل «A1»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-lock59"
+     },
+     {
+      "label": "كتم «A1»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-mute59"
+     },
+     {
+      "label": "خصائص المسار «A1»",
+      "pressed": null,
+      "w": 22,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-props59"
+     },
+     {
+      "label": "نقل «A1» لأعلى",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «A1» لأسفل",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "حذف المسار الفارغ «A1»",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 42,
+    "top": 730,
+    "bottom": 772,
+    "name": "A2",
+    "kind": "صوت",
+    "buttons": [
+     {
+      "label": "قفل «A2»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-lock59"
+     },
+     {
+      "label": "كتم «A2»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-mute59"
+     },
+     {
+      "label": "خصائص المسار «A2»",
+      "pressed": null,
+      "w": 22,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-props59"
+     },
+     {
+      "label": "نقل «A2» لأعلى",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «A2» لأسفل",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "حذف المسار الفارغ «A2»",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   }
+  ],
+  "fullTracks": 4,
+  "visibleTracks": 5,
+  "splitter": {
+   "h": 8,
+   "valuenow": "292",
+   "label": "تغيير ارتفاع التايملاين",
+   "tabIndex": 0
+  },
+  "panelStyleHeight": "292px",
+  "panelMaxHeight": "460px"
+ },
+ "drag": {
+  "x": 640,
+  "y": 420,
+  "before": 292,
+  "valuenow": "292",
+  "afterDrag": 412,
+  "valuenowAfter": "412",
+  "stageAfterDrag": [
+   710,
+   87
+  ],
+  "afterKeyDown": 402,
+  "valuenowAfterKey": "402"
+ },
+ "flags": [
+  {
+   "name": "ترجمة",
+   "kind": "ترجمة",
+   "btns": [
+    "قفل «ترجمة»",
+    "إخفاء «ترجمة»",
+    "خصائص المسار «ترجمة»",
+    null,
+    null,
+    "حذف المسار الفارغ «ترجمة»"
+   ]
+  },
+  {
+   "name": "تعديل",
+   "kind": "تعديل",
+   "btns": [
+    "قفل «تعديل»",
+    "إخفاء «تعديل»",
+    "خصائص المسار «تعديل»",
+    null,
+    null,
+    "حذف المسار الفارغ «تعديل»"
+   ]
+  },
+  {
+   "name": "V2",
+   "kind": "فيديو",
+   "btns": [
+    "قفل «V2»",
+    "كتم «V2»",
+    "إخفاء «V2»",
+    "خصائص المسار «V2»",
+    null,
+    null
+   ]
+  },
+  {
+   "name": "V1",
+   "kind": "فيديو",
+   "btns": [
+    "قفل «V1»",
+    "كتم «V1»",
+    "إخفاء «V1»",
+    "خصائص المسار «V1»",
+    null,
+    null
+   ]
+  },
+  {
+   "name": "A1",
+   "kind": "صوت",
+   "btns": [
+    "قفل «A1»",
+    "كتم «A1»",
+    "خصائص المسار «A1»",
+    null,
+    null,
+    "حذف المسار الفارغ «A1»"
+   ]
+  },
+  {
+   "name": "A2",
+   "kind": "صوت",
+   "btns": [
+    "قفل «A2»",
+    "كتم «A2»",
+    "خصائص المسار «A2»",
+    null,
+    null,
+    "حذف المسار الفارغ «A2»"
+   ]
+  }
+ ],
+ "extra": {
+  "flags": [
+   {
+    "name": "ترجمة",
+    "kind": "ترجمة",
+    "h": 48,
+    "btns": [
+     [
+      "قفل «ترجمة»",
+      "false",
+      "26x26"
+     ],
+     [
+      "إخفاء «ترجمة»",
+      "false",
+      "26x26"
+     ]
+    ]
+   },
+   {
+    "name": "تعديل",
+    "kind": "تعديل",
+    "h": 48,
+    "btns": [
+     [
+      "قفل «تعديل»",
+      "false",
+      "26x26"
+     ],
+     [
+      "إخفاء «تعديل»",
+      "false",
+      "26x26"
+     ]
+    ]
+   },
+   {
+    "name": "V2",
+    "kind": "فيديو",
+    "h": 48,
+    "btns": [
+     [
+      "قفل «V2»",
+      "false",
+      "26x26"
+     ],
+     [
+      "كتم «V2»",
+      "false",
+      "26x26"
+     ],
+     [
+      "إظهار «V2»",
+      "true",
+      "26x26"
+     ]
+    ]
+   },
+   {
+    "name": "V1",
+    "kind": "فيديو",
+    "h": 48,
+    "btns": [
+     [
+      "فتح قفل «V1»",
+      "true",
+      "26x26"
+     ],
+     [
+      "كتم «V1»",
+      "false",
+      "26x26"
+     ],
+     [
+      "إخفاء «V1»",
+      "false",
+      "26x26"
+     ]
+    ]
+   },
+   {
+    "name": "A1",
+    "kind": "صوت",
+    "h": 42,
+    "btns": [
+     [
+      "قفل «A1»",
+      "false",
+      "26x26"
+     ],
+     [
+      "إلغاء كتم «A1»",
+      "true",
+      "26x26"
+     ]
+    ]
+   },
+   {
+    "name": "A2",
+    "kind": "صوت",
+    "h": 42,
+    "btns": [
+     [
+      "قفل «A2»",
+      "false",
+      "26x26"
+     ],
+     [
+      "كتم «A2»",
+      "false",
+      "26x26"
+     ]
+    ]
+   }
+  ],
+  "props": {
+   "expanded": "true",
+   "subVisible": "flex",
+   "subControls": [
+    "لون المسار V1",
+    "ارتفاع المسار V1",
+    null,
+    null
+   ]
+  },
+  "sizes": {
+   "s": [
+    36,
+    36,
+    36,
+    36,
+    32,
+    32
+   ],
+   "l": [
+    84,
+    84,
+    84,
+    84,
+    72,
+    72
+   ],
+   "m": [
+    48,
+    48,
+    48,
+    48,
+    42,
+    42
+   ]
+  }
+ },
+ "persistence": {
+  "beforeReload": "452",
+  "afterReload": {
+   "valuenow": "452",
+   "panel": 452
+  }
+ },
+ "simple": {
+  "splitterDisplay": "block",
+  "panel": 452,
+  "valuenow": "452"
+ },
+ "1920x1080": {
+  "inner": [
+   1920,
+   1080
+  ],
+  "panel": {
+   "w": 1904,
+   "h": 452,
+   "top": 620,
+   "bottom": 1072
+  },
+  "scroll": {
+   "w": 1902,
+   "h": 368,
+   "top": 670,
+   "bottom": 1038
+  },
+  "toolbar": {
+   "w": 1902,
+   "h": 49,
+   "top": 621,
+   "bottom": 670
+  },
+  "footer": {
+   "w": 1902,
+   "h": 33,
+   "top": 1038,
+   "bottom": 1071
+  },
+  "previewStage": {
+   "w": 1350,
+   "h": 377,
+   "top": 127,
+   "bottom": 504
+  },
+  "trackHeadersW": 236,
+  "heads": [
+   {
+    "h": 48,
+    "top": 698,
+    "bottom": 746,
+    "name": "ترجمة",
+    "kind": "ترجمة",
+    "buttons": [
+     {
+      "label": "قفل «ترجمة»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-lock59"
+     },
+     {
+      "label": "إخفاء «ترجمة»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-hide59"
+     },
+     {
+      "label": "خصائص المسار «ترجمة»",
+      "pressed": null,
+      "w": 22,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-props59"
+     },
+     {
+      "label": "نقل «ترجمة» لأعلى",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «ترجمة» لأسفل",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "حذف المسار الفارغ «ترجمة»",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 48,
+    "top": 746,
+    "bottom": 794,
+    "name": "تعديل",
+    "kind": "تعديل",
+    "buttons": [
+     {
+      "label": "قفل «تعديل»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-lock59"
+     },
+     {
+      "label": "إخفاء «تعديل»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-hide59"
+     },
+     {
+      "label": "خصائص المسار «تعديل»",
+      "pressed": null,
+      "w": 22,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-props59"
+     },
+     {
+      "label": "نقل «تعديل» لأعلى",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «تعديل» لأسفل",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "حذف المسار الفارغ «تعديل»",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 48,
+    "top": 794,
+    "bottom": 842,
+    "name": "V2",
+    "kind": "فيديو",
+    "buttons": [
+     {
+      "label": "قفل «V2»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-lock59"
+     },
+     {
+      "label": "كتم «V2»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-mute59"
+     },
+     {
+      "label": "إخفاء «V2»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-hide59"
+     },
+     {
+      "label": "خصائص المسار «V2»",
+      "pressed": null,
+      "w": 22,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-props59"
+     },
+     {
+      "label": "نقل «V2» لأعلى",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «V2» لأسفل",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 48,
+    "top": 842,
+    "bottom": 890,
+    "name": "V1",
+    "kind": "فيديو",
+    "buttons": [
+     {
+      "label": "قفل «V1»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-lock59"
+     },
+     {
+      "label": "كتم «V1»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-mute59"
+     },
+     {
+      "label": "إخفاء «V1»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-hide59"
+     },
+     {
+      "label": "خصائص المسار «V1»",
+      "pressed": null,
+      "w": 22,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-props59"
+     },
+     {
+      "label": "نقل «V1» لأعلى",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «V1» لأسفل",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 42,
+    "top": 890,
+    "bottom": 932,
+    "name": "A1",
+    "kind": "صوت",
+    "buttons": [
+     {
+      "label": "قفل «A1»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-lock59"
+     },
+     {
+      "label": "كتم «A1»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-mute59"
+     },
+     {
+      "label": "خصائص المسار «A1»",
+      "pressed": null,
+      "w": 22,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-props59"
+     },
+     {
+      "label": "نقل «A1» لأعلى",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «A1» لأسفل",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "حذف المسار الفارغ «A1»",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 42,
+    "top": 932,
+    "bottom": 974,
+    "name": "A2",
+    "kind": "صوت",
+    "buttons": [
+     {
+      "label": "قفل «A2»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-lock59"
+     },
+     {
+      "label": "كتم «A2»",
+      "pressed": "false",
+      "w": 26,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-flag59 flag-mute59"
+     },
+     {
+      "label": "خصائص المسار «A2»",
+      "pressed": null,
+      "w": 22,
+      "h": 26,
+      "cls": "btn55 btn-icon55 track-props59"
+     },
+     {
+      "label": "نقل «A2» لأعلى",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «A2» لأسفل",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "حذف المسار الفارغ «A2»",
+      "pressed": null,
+      "w": 0,
+      "h": 0,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   }
+  ],
+  "fullTracks": 6,
+  "visibleTracks": 6,
+  "splitter": {
+   "h": 8,
+   "valuenow": "452",
+   "label": "تغيير ارتفاع التايملاين",
+   "tabIndex": 0
+  },
+  "panelStyleHeight": "452px",
+  "panelMaxHeight": "820px"
+ }
+}
