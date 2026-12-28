@@ -38,7 +38,7 @@ jobs:
         shell: pwsh
         run: |
           git fetch origin main
-          git show origin/main:YOUS-PRO-Studio-6.0.1-work-in-progress.zip > "$env:RUNNER_TEMP\assets.zip"
+          git show --output="$env:RUNNER_TEMP\assets.zip" origin/main:YOUS-PRO-Studio-6.0.1-work-in-progress.zip > "$env:RUNNER_TEMP\assets.zip"
           Expand-Archive -LiteralPath "$env:RUNNER_TEMP\assets.zip" -DestinationPath "$env:RUNNER_TEMP\assets-src" -Force
           foreach ($dir in @('assets', 'build')) {
             if (Test-Path $dir) { Remove-Item $dir -Recurse -Force }
