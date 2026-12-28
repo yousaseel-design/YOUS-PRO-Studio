@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark" data-motion="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' app: blob: data:; media-src 'self' app: blob:; connect-src 'self'; font-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>YOUS-PRO Studio 6.0.1</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand55" title="YOUS-PRO Studio 6.0.1">
+    <span id="brand-logo" class="brand-logo55" aria-hidden="true"></span>
+    <span class="brand-text55">YOUS-PRO <span>Studio</span></span>
+    <span class="brand-ver55">6.0.1</span>
+  </div>
+  <div class="project-box55">
+    <input id="project-name" type="text" aria-label="اسم المشروع" autocomplete="off" spellcheck="false">
+    <span id="dirty-dot" title="لا تغييرات غير محفوظة" aria-label="حالة الحفظ"></span>
+  </div>
+  <nav class="top-actions" aria-label="إجراءات المشروع">
+    <!-- 5.6 declutter: primary actions stay visible; the rest live in
+         the real "More" menu below (same buttons, ids and handlers). -->
+    <div class="top-group55" role="group" aria-label="ملف المشروع">
+      <button id="btn-new" type="button" data-icon="plus" title="مشروع جديد (Ctrl+N)">جديد</button>
+      <button id="btn-open" type="button" data-icon="folderOpen" title="فتح مشروع (Ctrl+O)">فتح</button>
+      <button id="btn-save" type="button" data-icon="save" title="حفظ (Ctrl+S)">حفظ</button>
+      <button id="btn-import" type="button" data-icon="import" class="btn-accent55" title="استيراد وسائط (Ctrl+I)">استيراد</button>
+    </div>
+    <div class="top-group55 mode-bar55" id="mode-bar" role="group" aria-label="أوضاع العمل: مونتاج وألوان وصوت ومؤثرات"></div>
+    <div class="top-group55" role="group" aria-label="التصدير والتراجع">
+      <button id="btn-export-open" type="button" data-icon="export" class="btn-export55" title="فتح لوحة التصدير (Ctrl+E)" aria-pressed="false">تصدير</button>
+      <button id="btn-undo" type="button" data-icon="undo" title="تراجع (Ctrl+Z)" aria-label="تراجع">تراجع</button>
+      <button id="btn-redo" type="button" data-icon="redo" title="إعادة (Ctrl+Y)" aria-label="إعادة">إعادة</button>
+    </div>
+    <div class="top-group55 density56" id="density-bar56" role="group" aria-label="كثافة مساحة العمل: بسيط للمبتدئ أو متقدم للمحترف">
+      <button id="btn-density-simple56" type="button" data-icon="sparkles" aria-pressed="false" title="مساحة بسيطة للمبتدئ: معاينة أكبر ولوحات أقل — كل الوظائف باقية في قائمة «المزيد» ولوحة الأوامر">بسيط</button>
+      <button id="btn-density-advanced56" type="button" data-icon="sliders" aria-pressed="true" title="مساحة متقدمة للمحترف: كل اللوحات والأدوات ظاهرة وقابلة للتحجيم وإعادة الترتيب">متقدم</button>
+    </div>
+    <button id="btn-workspace57" type="button" class="menu-btn57" data-icon="chevronDown">مساحة العمل</button>
+    <div class="top-more-wrap56">
+      <button id="btn-top-more56" type="button" data-icon="chevronDown" aria-haspopup="menu" aria-expanded="false" aria-controls="top-more-menu56" title="المزيد من الإجراءات: حفظ باسم، لون، صوت، حركة، كابشن، أوامر، مظهر، إعدادات، إظهار اللوحات">المزيد</button>
+      <div id="top-more-menu56" class="menu55 top-more-menu56" role="menu" aria-label="المزيد من الإجراءات" hidden>
+        <button id="btn-save-as" type="button" role="menuitem" data-icon="save" title="حفظ باسم (Ctrl+Shift+S)">حفظ باسم</button>
+        <div class="menu55-sep" aria-hidden="true"></div>
+        <button id="btn-color-open" type="button" role="menuitem" data-icon="palette" aria-pressed="false" title="فتح مساحة اللون: درجة وعجلات ومنحنيات وLUT وكروما ومقاييس">لون</button>
+        <button id="btn-audio-open" type="button" role="menuitem" data-icon="sliders" aria-pressed="false" title="فتح خلاط الصوت: قنوات وEQ وضاغط وجهارة وخفض وتسجيل">صوت</button>
+        <button id="btn-motion-open" type="button" role="menuitem" data-icon="film" aria-pressed="false" title="فتح مساحة الحركة: كي فريم وكاميرا وتتبع وتثبيت">حركة</button>
+        <button id="btn-captions-open" type="button" role="menuitem" data-icon="captions" aria-pressed="false" title="فتح مساحة الكابشن: cues وأنماط واستيراد/تصدير SRT/VTT">كابشن</button>
+        <div class="menu55-sep" aria-hidden="true"></div>
+        <button id="btn-palette-open" type="button" role="menuitem" data-icon="command" title="لوحة الأوامر (Ctrl/Cmd+K)" aria-label="لوحة الأوامر">لوحة الأوامر</button>
+        <button id="btn-motion55" type="button" role="menuitem" data-icon="activity" aria-pressed="true" title="حركات الواجهة: مفعّلة — انقر للتعطيل" aria-label="تبديل حركات الواجهة">حركات الواجهة</button>
+        <button id="btn-theme" type="button" role="menuitem" data-icon="moon" title="التبديل إلى المظهر الفاتح" aria-pressed="false" aria-label="تبديل المظهر بين الداكن والفاتح">داكن</button>
+        <button id="btn-project-settings59-more" type="button" role="menuitem" data-icon="settings" title="أبعاد الفيديو ومعدل الإطارات ومعدل الصوت ولون الخلفية" aria-label="إعدادات المشروع">إعدادات المشروع</button>
+        <button id="btn-settings-open" type="button" role="menuitem" data-icon="settings" title="الإعدادات ومساحات العمل والاختصارات (Ctrl/Cmd+,)" aria-pressed="false" aria-label="الإعدادات">الإعدادات</button>
+        <button id="btn-about59" type="button" role="menuitem" data-icon="globe" title="عن المطوّر ASEEL YOUS وروابط التواصل">عن المطوّر</button>
+        <button id="btn-start-screen" type="button" role="menuitem" data-icon="home" title="فتح شاشة البداية: مشاريع أخيرة وقوالب واسترداد" aria-label="شاشة البداية">شاشة البداية</button>
+        <div class="menu55-sep" aria-hidden="true"></div>
+        <button id="btn-panel-library56" type="button" role="menuitem" data-icon="eye" title="إظهار/إخفاء المكتبة">إظهار/إخفاء المكتبة</button>
+        <button id="btn-panel-inspector56" type="button" role="menuitem" data-icon="eye" title="إظهار/إخفاء الخصائص">إظهار/إخفاء الخصائص</button>
+        <button id="btn-panel-timeline56" type="button" role="menuitem" data-icon="eye" title="إظهار/إخفاء التايملاين">إظهار/إخفاء التايملاين</button>
+      </div>
+    </div>
+  </nav>
+  <div id="status" role="status" aria-live="polite">جاهز</div>
+  <div id="sr-announcer" class="visually-hidden" role="status" aria-live="polite"></div>
+</header>
+
+<div id="electron-warning" role="note" hidden>
+  <span data-icon="warning" data-icon-only aria-hidden="true"></span>
+  <span id="electron-warning-text">نسخة متصفح تجريبية: التحرير يعمل؛ الحفظ والفتح والاستيراد الكامل وFFmpeg في تطبيق Electron.</span>
+  <button id="btn-electron-warning-close" type="button" data-icon="close" data-icon-only title="إغلاق تنبيه نسخة التجربة" aria-label="إغلاق تنبيه نسخة التجربة"></button>
+</div>
+<div id="recovery-bar" hidden></div>
+<nav id="guide57" aria-label="خطوات المونتاج للمبتدئين">
+  <button type="button" data-step57="import" data-icon="import">1. استورد ملفاتك</button>
+  <button type="button" data-step57="media" data-icon="film">2. اسحبها إلى التايملاين</button>
+  <button type="button" data-step57="split" data-icon="scissors">3. قصّ عند المؤشر</button>
+  <button type="button" data-step57="text" data-icon="type">4. أضف نصاً</button>
+  <button type="button" data-step57="transition" data-icon="sparkles">5. أضف انتقالاً</button>
+  <button type="button" data-step57="export" data-icon="export">6. صدّر الفيديو</button>
+</nav>
+<nav id="workspace-bar" aria-label="مساحات العمل وإظهار اللوحات"></nav>
+
+<main id="workspace">
+  <aside id="library-panel" class="panel" role="region" aria-label="المكتبة">
+    <div class="panel-head">
+      <h2>المكتبة</h2>
+      <div id="library-view-toggle" role="group" aria-label="طريقة عرض المكتبة">
+        <button id="btn-lib-grid" type="button" data-icon="grid" title="عرض شبكي بمصغرات" aria-pressed="true" aria-label="عرض شبكي">شبكة</button>
+        <button id="btn-lib-list" type="button" data-icon="list" title="عرض قائمة بتفاصيل كاملة" aria-pressed="false" aria-label="عرض قائمة">قائمة</button>
+      </div>
+      <button id="btn-import-2" type="button" data-icon="plus" title="استيراد وسائط (Ctrl+I)">استيراد</button>
+      <button id="btn-library-collapse56" type="button" data-icon="chevronRight" data-icon-only title="طي المكتبة (تعود من «المزيد»)" aria-label="طي المكتبة"></button>
+    </div>
+    <div id="library-back59" hidden>
+      <button id="btn-library-back59" type="button" data-icon="chevronRight" title="رجوع إلى قائمة التبويبات" aria-label="رجوع إلى قائمة التبويبات">رجوع</button>
+      <span id="library-section-title59"></span>
+    </div>
+    <nav id="library-tabs" role="tablist" aria-label="أقسام المكتبة">
+      <button type="button" class="lib-tab" role="tab" aria-selected="false" data-lib="media">وسائط</button>
+      <button type="button" class="lib-tab" role="tab" aria-selected="false" data-lib="text">نصوص</button>
+      <button type="button" class="lib-tab" role="tab" aria-selected="false" data-lib="shapes">أشكال</button>
+      <button type="button" class="lib-tab" role="tab" aria-selected="false" data-lib="templates">قوالب</button>
+      <button type="button" class="lib-tab" role="tab" aria-selected="false" data-lib="elements">عناصر</button>
+      <button type="button" class="lib-tab" role="tab" aria-selected="false" data-lib="layouts">تخطيطات</button>
+      <button type="button" class="lib-tab" role="tab" aria-selected="false" data-lib="animations">حركات</button>
+      <button type="button" class="lib-tab" role="tab" aria-selected="false" data-lib="transitions51">انتقالات</button>
+      <button type="button" class="lib-tab" role="tab" aria-selected="false" data-lib="content52">محتوى 5.2</button>
+    </nav>
+    <div id="library-tools">
+      <input id="library-search" type="search" placeholder="بحث في القسم…" aria-label="بحث في المكتبة">
+      <select id="library-category" aria-label="تصفية بالفئة" hidden></select>
+    </div>
+    <p class="hint" id="library-hint">اسحب أصلاً إلى التايملاين، أو أفلت ملفات من النظام في أي مكان بالنافذة.</p>
+    <div id="library-list"></div>
+    <div class="panel-foot">
+      <label class="check-label" title="نسخة أصغر من الفيديو لمعاينة سلسة، والتصدير من الأصل دائماً">
+        <input id="chk-use-proxy" type="checkbox" checked> استخدام النسخ الخفيفة في المعاينة (بروكسي)
+      </label>
+      <button id="btn-proxy-info59" type="button" class="info59" aria-label="شرح النسخة الخفيفة" title="نسخة أصغر من الفيديو لمعاينة سلسة، والتصدير من الأصل دائماً">i</button>
+      <button id="btn-clear-proxy" type="button" title="حذف النسخ الخفيفة المخزنة مؤقتاً">مسح النسخ الخفيفة المخزنة</button>
+    </div>
+  </aside>
+
+  <section id="preview-panel" class="panel" role="region" aria-label="المعاينة">
+    <div class="panel-head">
+      <h2>معاينة البرنامج</h2><span id="preview-title" class="muted"></span>
+      <span id="preview-backend" class="badge" title="مسار الرسم العامل"></span>
+    </div>
+    <div id="preview-stage">
+      <canvas id="program-canvas" role="img" aria-label="إطار البرنامج المركّب عند المؤشر"></canvas>
+      <canvas id="safe-area-canvas" hidden aria-hidden="true"></canvas>
+      <div id="preview-empty" class="preview-note" hidden></div>
+    </div>
+    <div id="preview-tools">
+      <label class="tool-label" for="preview-quality">الجودة</label>
+      <select id="preview-quality" title="مقياس جودة المعاينة (لا يؤثر في التصدير)">
+        <option value="1">كاملة</option>
+        <option value="0.5" selected>نصف</option>
+        <option value="0.25">ربع</option>
+        <option value="adaptive">تكيفية (5.2)</option>
+      </select>
+      <button id="btn-safe-area" type="button" data-icon="monitor" title="إظهار/إخفاء أدلة المنطقة الآمنة" aria-pressed="false">منطقة آمنة</button>
+      <button id="btn-warp59" type="button" data-icon="sliders" aria-pressed="false" title="وضع Warp/المنظور: اسحب زوايا مستطيل التحديد بحرية (أو Alt+سحب زاوية)">Warp</button>
+      <button id="btn-guides" type="button" data-icon="grid" title="إظهار/إخفاء أدلة الشبكة: أثلاث ومركز وحدود (G) — معاينة فقط، لا تظهر في التصدير" aria-pressed="false">أدلة شبكة</button>
+      <select id="snapshot-format" title="صيغة لقطة الإطار" aria-label="صيغة لقطة الإطار">
+        <option value="png" selected>PNG</option><option value="jpg">JPG</option><option value="webp">WebP</option>
+      </select>
+      <button id="btn-snapshot" type="button" data-icon="camera" title="حفظ إطار البرنامج الحالي كصورة">لقطة</button>
+      <button id="btn-fullscreen55" type="button" data-icon="fullscreen" aria-pressed="false" title="ملء الشاشة للمعاينة — Esc للخروج">ملء الشاشة</button>
+      <span id="preview-perf" class="muted" dir="ltr" title="زمن رسم الإطار والإطارات الساقطة"></span>
+    </div>
+    <div id="transport">
+      <button id="btn-go-start" type="button" data-icon="skipBack" data-icon-only title="البداية (Home)" aria-label="الذهاب إلى البداية"></button>
+      <button id="btn-prev-frame" type="button" data-icon="prevFrame" data-icon-only title="إطار سابق" aria-label="إطار سابق"></button>
+      <button id="btn-play" type="button" data-icon="play" title="تشغيل/إيقاف (Space)">تشغيل</button>
+      <button id="btn-next-frame" type="button" data-icon="nextFrame" data-icon-only title="إطار تالٍ" aria-label="إطار تالٍ"></button>
+      <button id="btn-go-end" type="button" data-icon="skipForward" data-icon-only title="النهاية (End)" aria-label="الذهاب إلى النهاية"></button>
+      <button id="btn-loop" type="button" data-icon="loop" title="تكرار التشغيل ضمن النطاق (L)" aria-pressed="false">تكرار</button>
+      <span id="timecode" dir="ltr">00:00:00:00</span>
+      <span id="duration-label" class="muted" dir="ltr"></span>
+    </div>
+  </section>
+
+  <aside id="inspector-panel" class="panel" role="region" aria-label="الخصائص">
+    <div class="panel-head"><h2>الخصائص</h2><button id="btn-inspector-collapse56" type="button" data-icon="chevronLeft" data-icon-only title="طي الخصائص (تعود من «المزيد»)" aria-label="طي الخصائص"></button></div>
+    <div id="inspector-body"></div>
+  </aside>
+</main>
+
+<section id="color-panel" class="panel drawer" role="region" aria-label="مساحة اللون" hidden>
+  <div class="panel-head">
+    <h2>اللون</h2>
+    <span class="muted">درجة المقطع المحدد أو طبقة التعديل — تنعكس في المعاينة والتصدير</span>
+    <button id="btn-color-close" type="button" title="إغلاق مساحة اللون" data-icon="close">إغلاق</button>
+  </div>
+  <div id="color-panel-body" class="drawer-body"></div>
+</section>
+
+<section id="audio-panel" class="panel drawer" role="region" aria-label="خلاط الصوت" hidden>
+  <div class="panel-head">
+    <h2>الصوت</h2>
+    <span class="muted">خلاط وEQ وضاغط وجهارة BS.1770 وخفض موسيقى وتسجيل تعليق</span>
+    <button id="btn-audio-close" type="button" title="إغلاق خلاط الصوت" data-icon="close">إغلاق</button>
+  </div>
+  <div id="audio-panel-body" class="drawer-body"></div>
+</section>
+
+<section id="motion-panel" class="panel drawer" role="region" aria-label="مساحة الحركة" hidden>
+  <div class="panel-head">
+    <h2>الحركة</h2>
+    <span class="muted">كي فريم عام وكاميرا وتتبع ZNCC وتثبيت اهتزاز — في المعاينة والتصدير</span>
+    <button id="btn-motion-close" type="button" title="إغلاق مساحة الحركة" data-icon="close">إغلاق</button>
+  </div>
+  <div id="motion-panel-body" class="drawer-body"></div>
+</section>
+
+<section id="captions-panel" class="panel drawer" role="region" aria-label="مساحة الكابشن" hidden>
+  <div class="panel-head">
+    <h2>الكابشن</h2>
+    <span class="muted">cues قابلة للتحرير وحرق اختياري وSRT/VTT</span>
+    <button id="btn-captions-close" type="button" title="إغلاق مساحة الكابشن" data-icon="close">إغلاق</button>
+  </div>
+  <div id="captions-panel-body" class="drawer-body"></div>
+</section>
+
+<section id="export-panel" class="panel drawer" role="region" aria-label="التصدير" hidden>
+  <div class="panel-head">
+    <h2>تصدير</h2>
+    <span id="export-summary-line" class="muted"></span>
+    <button id="btn-export-close" type="button" title="إغلاق لوحة التصدير" data-icon="close">إغلاق</button>
+  </div>
+  <div id="export-body">
+    <div id="export-controls">
+      <div class="field">
+        <label for="export-format">الصيغة</label>
+        <select id="export-format">
+          <option value="mp4" selected>MP4 · H.264/AAC</option>
+          <option value="mov">MOV · H.264/AAC</option>
+          <option value="webm">WebM · VP9/Opus</option>
+          <option value="gif">GIF · لوحة ألوان</option>
+          <option value="wav">WAV · صوت فقط</option>
+          <option value="mp3">MP3 · صوت فقط</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="export-scale">الدقة</label>
+        <select id="export-scale">
+          <option value="1" selected>دقة التسلسل</option>
+          <option value="0.5">نصف الدقة</option>
+          <option value="0.25">ربع الدقة</option>
+          <option value="720p">720p ‏1280×720</option>
+          <option value="1080p">1080p ‏1920×1080</option>
+          <option value="2k">2K ‏2560×1440</option>
+          <option value="4k">4K ‏3840×2160</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="export-range">النطاق</label>
+        <select id="export-range">
+          <option value="full" selected>التسلسل كاملاً</option>
+          <option value="inout">نطاق الدخول/الخروج</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="export-quality-mode">الجودة</label>
+        <select id="export-quality-mode">
+          <option value="crf" selected>CRF (ثابتة الجودة)</option>
+          <option value="bitrate">معدل بت</option>
+        </select>
+      </div>
+      <div class="field" id="export-crf-field">
+        <label for="export-crf">CRF (أقل = أفضل)</label>
+        <input id="export-crf" type="number" min="0" max="51" step="1" value="18">
+      </div>
+      <div class="field" id="export-bitrate-field" hidden>
+        <label for="export-bitrate">معدل البت kbps</label>
+        <input id="export-bitrate" type="number" min="100" max="100000" step="100" value="12000">
+      </div>
+      <div class="field">
+        <label for="export-video-codec">ترميز الفيديو</label>
+        <select id="export-video-codec" title="H.265 وAV1 أصغر حجماً وأبطأ ترميزاً؛ التوافق يتبع الحاوية">
+          <option value="h264" selected>H.264</option>
+          <option value="h265">H.265 / HEVC</option>
+          <option value="av1">AV1</option>
+          <option value="vp9">VP9</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="export-audio-codec">ترميز الصوت</label>
+        <select id="export-audio-codec">
+          <option value="aac" selected>AAC</option>
+          <option value="opus">Opus</option>
+          <option value="mp3">MP3</option>
+          <option value="wav">WAV (PCM)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="export-audio-bitrate">معدل بت الصوت kbps</label>
+        <input id="export-audio-bitrate" type="number" min="32" max="512" step="32" value="192">
+      </div>
+      <div class="field">
+        <label for="export-sample-rate">معدل عينة الصوت</label>
+        <select id="export-sample-rate">
+          <option value="44100">44.1 kHz</option>
+          <option value="48000" selected>48 kHz</option>
+          <option value="96000">96 kHz</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="export-fps-mode">معدل الإطارات</label>
+        <select id="export-fps-mode" title="CFR ثابت (افتراضي) أو VFR متغير">
+          <option value="cfr" selected>CFR ثابت</option>
+          <option value="vfr">VFR متغير</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="export-preset">سرعة الترميز</label>
+        <select id="export-preset">
+          <option value="ultrafast">الأسرع</option>
+          <option value="veryfast" selected>سريع (veryfast)</option>
+          <option value="medium">متوازن (medium)</option>
+          <option value="slow">أفضل ضغط (slow)</option>
+        </select>
+      </div>
+      <label class="check-label"><input id="export-audio" type="checkbox" checked> تضمين الصوت</label>
+      <div class="field">
+        <label for="export-sidecar">ملف كابشن جانبي</label>
+        <select id="export-sidecar" title="كتابة SRT/VTT بجانب ملف الفيديو المصدر">
+          <option value="none" selected>بدون</option>
+          <option value="srt">SRT بجانب الفيديو</option>
+          <option value="vtt">VTT بجانب الفيديو</option>
+        </select>
+      </div>
+      <button id="btn-export-queue" type="button" title="اختيار الوجهة وإضافة مهمة تصدير إلى الطابور">إضافة إلى طابور التصدير</button>
+    </div>
+    <div id="export-warnings" hidden></div>
+    <div id="export-jobs" aria-label="مهام التصدير"></div>
+  </div>
+</section>
+
+<section id="settings-panel" class="panel drawer" role="region" aria-label="الإعدادات" hidden>
+  <div class="panel-head">
+    <h2>الإعدادات</h2>
+    <span class="muted">مساحات عمل واختصارات وكاش وتشخيصات — تُحفظ تلقائياً</span>
+    <button id="btn-settings-close" type="button" title="إغلاق الإعدادات" data-icon="close">إغلاق</button>
+  </div>
+  <div id="settings-panel-body" class="drawer-body"></div>
+</section>
+
+<section id="timeline-panel" role="region" aria-label="التايملاين">
+  <div id="timeline-toolbar">
+    <div class="tool-group" role="group" aria-label="الأدوات">
+      <button type="button" class="tool-btn" data-tool="select" aria-pressed="false" title="تحديد/نقل — اسحب الحواف للقص">تحديد</button>
+      <button type="button" class="tool-btn" data-tool="trim" aria-pressed="false" title="قص: اسحب أي نصف من المقطع">قص</button>
+      <button type="button" class="tool-btn" data-tool="ripple" aria-pressed="false" title="قص مموّج: يزيح المقاطع التالية">Ripple</button>
+      <button type="button" class="tool-btn" data-tool="roll" aria-pressed="false" title="قص متدحرج بين مقطعين متلاصقين">Roll</button>
+      <button type="button" class="tool-btn" data-tool="slip" aria-pressed="false" title="انزلاق المصدر داخل المقطع">Slip</button>
+      <button type="button" class="tool-btn" data-tool="slide" aria-pressed="false" title="تحريك المقطع مع تمديد الجيران">Slide</button>
+      <button type="button" class="tool-btn" data-tool="blade" aria-pressed="false" title="شفرة: انقر مقطعاً لقسمه (B)">شفرة</button>
+    </div>
+    <button id="btn-snap" type="button" data-icon="magnet" title="المحاذاة المغناطيسية للحواف والعلامات والمؤشر" aria-pressed="true">مغناطيس</button>
+    <button id="btn-magnetic52" type="button" data-icon="magnet" title="الخط الزمني المغناطيسي 5.2: التصاق أقوى عند السحب" aria-pressed="false">مغناطيسي 5.2</button>
+    <button id="btn-close-gaps52" type="button" data-icon="layout" title="إغلاق فجوات مسار المقطع المحدد (أو كل المسارات)">إغلاق فجوات</button>
+    <button id="btn-magnetic-insert52" type="button" data-icon="plus" title="فتح فتحة إدراج عند المؤشر بمدة المقطع المحدد مع إزاحة التاليين">إدراج مغناطيسي</button>
+    <span class="sep" aria-hidden="true"></span>
+    <button id="btn-split" type="button" data-icon="scissors" title="تقسيم عند المؤشر (S)">تقسيم</button>
+    <button id="btn-duplicate" type="button" data-icon="copy" title="تكرار المحدد (Ctrl+D)" data-en="Duplicate">تكرار</button>
+    <button id="btn-delete" type="button" data-icon="trash" title="حذف المحدد (Delete)">حذف</button>
+    <button id="btn-ripple-delete" type="button" data-icon="trash" title="حذف مموّج (Shift+Delete)">حذف مموّج</button>
+    <span class="sep" aria-hidden="true"></span>
+    <span class="toolbar-label">مسار:</span>
+    <button id="btn-add-track-video" type="button" data-icon="film">+ فيديو</button>
+    <button id="btn-add-track-audio" type="button" data-icon="music">+ صوت</button>
+    <button id="btn-add-track-adjustment" type="button" data-icon="sliders">+ تعديل</button>
+    <button id="btn-add-track-caption" type="button" data-icon="captions">+ ترجمة</button>
+    <button id="btn-add-adjustment" type="button" data-icon="layers" title="طبقة تعديل عند المؤشر">+ طبقة تعديل</button>
+    <button id="btn-add-caption" type="button" data-icon="captions" title="كابشن عند المؤشر">+ كابشن</button>
+    <span class="sep" aria-hidden="true"></span>
+    <button id="btn-set-in" type="button" data-icon="chevronRight" title="تعيين بداية النطاق (I)">بداية النطاق</button>
+    <button id="btn-set-out" type="button" data-icon="chevronLeft" title="تعيين نهاية النطاق (O)">نهاية النطاق</button>
+    <button id="btn-clear-inout" type="button" data-icon="close" title="مسح نطاق الدخول/الخروج">مسح النطاق</button>
+    <button id="btn-marker" type="button" data-icon="marker" title="علامة عند المؤشر (M)">علامة</button>
+    <button id="btn-chapter-marker" type="button" data-icon="chapter" title="علامة فصل عند المؤشر (Shift+M) — تُصدَّر في قائمة الفصول">فصل</button>
+    <button id="btn-chapters" type="button" data-icon="list" title="عرض الفصول ونسخها بصيغة يوتيوب (Alt+C)">تصدير الفصول</button>
+    <span class="sep" aria-hidden="true"></span>
+    <button id="btn-copy-clips" type="button" data-icon="copy" title="نسخ المحدد (Ctrl+C)">نسخ</button>
+    <button id="btn-paste-clips" type="button" data-icon="paste" title="لصق عند المؤشر (Ctrl+V)">لصق</button>
+    <button id="btn-select-all" type="button" data-icon="check" title="تحديد كل المقاطع (Ctrl+A)">تحديد الكل</button>
+    <button id="btn-compound" type="button" data-icon="layers" title="تجميع المحدد في مقطع مركّب">مركّب</button>
+    <button id="btn-parent-seq" type="button" title="الرجوع إلى التسلسل الأب" hidden>رجوع للأب</button>
+    <span class="sep" aria-hidden="true"></span>
+    <span class="sep" aria-hidden="true"></span>
+    <select id="track-size57" title="ارتفاع كل المسارات" aria-label="ارتفاع كل المسارات">
+      <option value="" selected>ارتفاع المسارات</option>
+      <option value="s">صغير</option>
+      <option value="m">متوسط</option>
+      <option value="l">كبير</option>
+    </select>
+    <label class="zoom-label" for="zoom-slider">تكبير</label>
+    <input id="zoom-slider" type="range" min="0" max="1000" step="1" aria-label="تكبير التايملاين">
+    <button id="btn-zoom-fit" type="button" data-icon="fullscreen" title="ملاءمة التسلسل للعرض">ملاءمة</button>
+  </div>
+  <div id="timeline-scroll" dir="ltr">
+    <div id="timeline-inner">
+      <div id="track-headers"></div>
+      <div id="canvas-wrap"><canvas id="timeline-canvas" tabindex="0" role="application" aria-label="التايملاين: مقاطع ومسارات. استخدم الأسهم للتنقل بين الإطارات وSpace للتشغيل"></canvas></div>
+    </div>
+  </div>
+  <div id="timeline-footer" dir="ltr">
+    <input id="h-scroll" type="range" min="0" max="0" step="1" value="0" aria-label="تمرير أفقي للتايملاين">
+  </div>
+</section>
+
+<!-- 5.5 Lane A: cinematic start screen (real functions, big previews) -->
+<section id="start-screen" role="dialog" aria-label="شاشة البداية" hidden>
+  <div class="start55-glow" aria-hidden="true"></div>
+  <div class="start54-inner start55-inner">
+    <div class="start55-hero">
+      <span id="start-logo" class="start55-logo" aria-hidden="true"></span>
+      <div class="start55-hero-text">
+        <div class="start54-brand start55-brand">YOUS-PRO <span>Studio</span></div>
+        <p class="start55-tagline">استوديو مونتاج احترافي — حرّر، لوّن، وامزج الصوت في مساحة واحدة.</p>
+        <span class="start54-version start55-version">الإصدار 6.0.1 · Hybrid Media Engine</span>
+      </div>
+    </div>
+    <div class="start54-actions start55-actions">
+      <button id="btn-start-new" type="button" class="primary54 start55-cta" data-icon="plus" title="إنشاء مشروع جديد فارغ">مشروع جديد</button>
+      <button id="btn-start-open" type="button" class="start55-cta2" data-icon="folderOpen" title="فتح مشروع من ملف ‎.youspro عبر حوار اختيار الملف">فتح مشروع…</button>
+      <button id="btn-start-enter" type="button" class="start55-cta2" data-icon="monitor" title="الدخول إلى مساحة العمل بالمشروع الحالي">متابعة إلى مساحة العمل</button>
+      <div class="start55-search">
+        <span data-icon="search" data-icon-only aria-hidden="true"></span>
+        <input id="start-search" type="search" placeholder="بحث في المشاريع الأخيرة والقوالب…" aria-label="بحث في المشاريع الأخيرة والقوالب">
+      </div>
+    </div>
+    <div class="start54-section" aria-label="المشاريع الأخيرة">
+      <h2 class="start55-h2"><span data-icon="history" data-icon-only aria-hidden="true"></span> المشاريع الأخيرة</h2>
+      <div id="recent-list" class="start54-grid start55-grid"></div>
+      <div><button id="btn-start-clear-recents" type="button" data-icon="trash" title="مسح قائمة المشاريع الأخيرة">مسح القائمة</button></div>
+    </div>
+    <div class="start54-section" aria-label="قوالب جاهزة">
+      <h2 class="start55-h2"><span data-icon="layout" data-icon-only aria-hidden="true"></span> قوالب جاهزة</h2>
+      <div id="start-templates" class="start54-grid start55-grid"></div>
+    </div>
+    <div class="start55-two">
+      <div class="start54-section" aria-label="استعادة الحفظ التلقائي">
+        <h2 class="start55-h2"><span data-icon="history" data-icon-only aria-hidden="true"></span> استعادة الحفظ التلقائي</h2>
+        <div id="start-recovery"></div>
+      </div>
+      <div class="start54-section" aria-label="معلومات المشروع الحالي">
+        <h2 class="start55-h2"><span data-icon="film" data-icon-only aria-hidden="true"></span> المشروع الحالي</h2>
+        <div id="start-info-body"></div>
+      </div>
+    </div>
+    <div class="start54-foot">
+      <label class="check-label"><input id="start-show-on-startup" type="checkbox" checked> إظهار شاشة البداية عند التشغيل</label>
+      <span>كل الأزرار هنا تعمل فعلياً: المشاريع والقوالب والاسترداد تفتح مشروعاً حقيقياً.</span>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
