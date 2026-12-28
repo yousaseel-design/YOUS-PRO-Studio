@@ -1,0 +1,770 @@
+{
+ "1280x720": {
+  "inner": [
+   1280,
+   720
+  ],
+  "panel": {
+   "w": 1264,
+   "h": 288,
+   "top": 428,
+   "bottom": 716
+  },
+  "scroll": {
+   "w": 1262,
+   "h": 223,
+   "top": 472,
+   "bottom": 695
+  },
+  "toolbar": {
+   "w": 1262,
+   "h": 43,
+   "top": 429,
+   "bottom": 472
+  },
+  "footer": {
+   "w": 1262,
+   "h": 20,
+   "top": 695,
+   "bottom": 715
+  },
+  "previewStage": {
+   "w": 710,
+   "h": 211,
+   "top": 113,
+   "bottom": 324
+  },
+  "trackHeadersW": 236,
+  "heads": [
+   {
+    "h": 64,
+    "top": 500,
+    "bottom": 564,
+    "name": "ترجمة",
+    "kind": "ترجمة",
+    "buttons": [
+     {
+      "label": "نقل «ترجمة» لأعلى",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «ترجمة» لأسفل",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "قفل «ترجمة»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "كتم «ترجمة»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "إخفاء «ترجمة»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "حذف المسار الفارغ «ترجمة»",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 64,
+    "top": 564,
+    "bottom": 628,
+    "name": "تعديل",
+    "kind": "تعديل",
+    "buttons": [
+     {
+      "label": "نقل «تعديل» لأعلى",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «تعديل» لأسفل",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "قفل «تعديل»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "كتم «تعديل»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "إخفاء «تعديل»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "حذف المسار الفارغ «تعديل»",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 64,
+    "top": 628,
+    "bottom": 692,
+    "name": "V2",
+    "kind": "فيديو",
+    "buttons": [
+     {
+      "label": "نقل «V2» لأعلى",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «V2» لأسفل",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "قفل «V2»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "كتم «V2»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "إخفاء «V2»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 64,
+    "top": 692,
+    "bottom": 756,
+    "name": "V1",
+    "kind": "فيديو",
+    "buttons": [
+     {
+      "label": "نقل «V1» لأعلى",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «V1» لأسفل",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "قفل «V1»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "كتم «V1»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "إخفاء «V1»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 56,
+    "top": 756,
+    "bottom": 812,
+    "name": "A1",
+    "kind": "صوت",
+    "buttons": [
+     {
+      "label": "نقل «A1» لأعلى",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «A1» لأسفل",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "قفل «A1»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "كتم «A1»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "إخفاء «A1»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "حذف المسار الفارغ «A1»",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 56,
+    "top": 812,
+    "bottom": 868,
+    "name": "A2",
+    "kind": "صوت",
+    "buttons": [
+     {
+      "label": "نقل «A2» لأعلى",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «A2» لأسفل",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "قفل «A2»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "كتم «A2»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "إخفاء «A2»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "حذف المسار الفارغ «A2»",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   }
+  ],
+  "fullTracks": 3,
+  "visibleTracks": 4,
+  "splitter": {
+   "h": 8,
+   "valuenow": "292",
+   "label": "تغيير ارتفاع التايملاين",
+   "tabIndex": 0
+  },
+  "panelStyleHeight": "292px",
+  "panelMaxHeight": "288px"
+ },
+ "drag": {
+  "x": 640,
+  "y": 424,
+  "before": 288,
+  "valuenow": "292",
+  "afterDrag": 288,
+  "valuenowAfter": "412",
+  "stageAfterDrag": [
+   710,
+   211
+  ],
+  "afterKeyDown": 288,
+  "valuenowAfterKey": "402"
+ },
+ "flags": [
+  {
+   "name": "ترجمة",
+   "kind": "ترجمة",
+   "btns": [
+    null,
+    null,
+    "قفل «ترجمة»",
+    "كتم «ترجمة»",
+    "إخفاء «ترجمة»",
+    "حذف المسار الفارغ «ترجمة»"
+   ]
+  },
+  {
+   "name": "تعديل",
+   "kind": "تعديل",
+   "btns": [
+    null,
+    null,
+    "قفل «تعديل»",
+    "كتم «تعديل»",
+    "إخفاء «تعديل»",
+    "حذف المسار الفارغ «تعديل»"
+   ]
+  },
+  {
+   "name": "V2",
+   "kind": "فيديو",
+   "btns": [
+    null,
+    null,
+    "قفل «V2»",
+    "كتم «V2»",
+    "إخفاء «V2»"
+   ]
+  },
+  {
+   "name": "V1",
+   "kind": "فيديو",
+   "btns": [
+    null,
+    null,
+    "قفل «V1»",
+    "كتم «V1»",
+    "إخفاء «V1»"
+   ]
+  },
+  {
+   "name": "A1",
+   "kind": "صوت",
+   "btns": [
+    null,
+    null,
+    "قفل «A1»",
+    "كتم «A1»",
+    "إخفاء «A1»",
+    "حذف المسار الفارغ «A1»"
+   ]
+  },
+  {
+   "name": "A2",
+   "kind": "صوت",
+   "btns": [
+    null,
+    null,
+    "قفل «A2»",
+    "كتم «A2»",
+    "إخفاء «A2»",
+    "حذف المسار الفارغ «A2»"
+   ]
+  }
+ ],
+ "1920x1080": {
+  "inner": [
+   1920,
+   1080
+  ],
+  "panel": {
+   "w": 1904,
+   "h": 402,
+   "top": 670,
+   "bottom": 1072
+  },
+  "scroll": {
+   "w": 1902,
+   "h": 318,
+   "top": 720,
+   "bottom": 1038
+  },
+  "toolbar": {
+   "w": 1902,
+   "h": 49,
+   "top": 671,
+   "bottom": 720
+  },
+  "footer": {
+   "w": 1902,
+   "h": 33,
+   "top": 1038,
+   "bottom": 1071
+  },
+  "previewStage": {
+   "w": 1350,
+   "h": 427,
+   "top": 127,
+   "bottom": 554
+  },
+  "trackHeadersW": 236,
+  "heads": [
+   {
+    "h": 64,
+    "top": 748,
+    "bottom": 812,
+    "name": "ترجمة",
+    "kind": "ترجمة",
+    "buttons": [
+     {
+      "label": "نقل «ترجمة» لأعلى",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «ترجمة» لأسفل",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "قفل «ترجمة»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "كتم «ترجمة»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "إخفاء «ترجمة»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "حذف المسار الفارغ «ترجمة»",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 64,
+    "top": 812,
+    "bottom": 876,
+    "name": "تعديل",
+    "kind": "تعديل",
+    "buttons": [
+     {
+      "label": "نقل «تعديل» لأعلى",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «تعديل» لأسفل",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "قفل «تعديل»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "كتم «تعديل»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "إخفاء «تعديل»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "حذف المسار الفارغ «تعديل»",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 64,
+    "top": 876,
+    "bottom": 940,
+    "name": "V2",
+    "kind": "فيديو",
+    "buttons": [
+     {
+      "label": "نقل «V2» لأعلى",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «V2» لأسفل",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "قفل «V2»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "كتم «V2»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "إخفاء «V2»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 64,
+    "top": 940,
+    "bottom": 1004,
+    "name": "V1",
+    "kind": "فيديو",
+    "buttons": [
+     {
+      "label": "نقل «V1» لأعلى",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «V1» لأسفل",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "قفل «V1»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "كتم «V1»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "إخفاء «V1»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 56,
+    "top": 1004,
+    "bottom": 1060,
+    "name": "A1",
+    "kind": "صوت",
+    "buttons": [
+     {
+      "label": "نقل «A1» لأعلى",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «A1» لأسفل",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "قفل «A1»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "كتم «A1»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "إخفاء «A1»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "حذف المسار الفارغ «A1»",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   },
+   {
+    "h": 56,
+    "top": 1060,
+    "bottom": 1116,
+    "name": "A2",
+    "kind": "صوت",
+    "buttons": [
+     {
+      "label": "نقل «A2» لأعلى",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "نقل «A2» لأسفل",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "قفل «A2»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "كتم «A2»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "إخفاء «A2»",
+      "pressed": "false",
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     },
+     {
+      "label": "حذف المسار الفارغ «A2»",
+      "pressed": null,
+      "w": 22,
+      "h": 22,
+      "cls": "btn55 btn-icon55"
+     }
+    ]
+   }
+  ],
+  "fullTracks": 4,
+  "visibleTracks": 5,
+  "splitter": {
+   "h": 8,
+   "valuenow": "402",
+   "label": "تغيير ارتفاع التايملاين",
+   "tabIndex": 0
+  },
+  "panelStyleHeight": "402px",
+  "panelMaxHeight": "626.4px"
+ }
+}

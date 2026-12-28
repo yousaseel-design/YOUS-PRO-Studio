@@ -1,0 +1,18 @@
+{
+  "label": "run",
+  "node": "v24.22.1",
+  "platform": "linux/x64",
+  "scene24LayersMs": 0.39537,
+  "clips": 1200,
+  "validate1200Ms": 17.564,
+  "serialize1200Ms": 146.035,
+  "serializedBytes": 70543,
+  "deserialize1200Ms": 57.619,
+  "eval1200MidMs": 0.10933999999999999,
+  "snap10kMs": 0.571,
+  "moveClip1200Ms": 33.119,
+  "eval2hMs": 0.00895,
+  "memCyclesRssDeltaMiB": 19.6,
+  "memCyclesHeapDeltaMiB": 24.1,
+  "rssMiB": 245
+}

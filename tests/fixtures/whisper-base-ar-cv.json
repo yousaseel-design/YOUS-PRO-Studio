@@ -1,0 +1,164 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "base",
+		"multilingual": true,
+		"vocab": 51865,
+		"audio": {
+			"ctx": 1500,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"text": {
+			"ctx": 448,
+			"state": 512,
+			"head": 8,
+			"layer": 6
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "models/ggml-base.bin",
+		"language": "ar",
+		"translate": false
+	},
+	"result": {
+		"language": "ar"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:02,300"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 2300
+			},
+			"text": " الأرض كو كبن جميل"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,600",
+				"to": "00:00:05,200"
+			},
+			"offsets": {
+				"from": 2600,
+				"to": 5200
+			},
+			"text": " السفر بالسفينة موت عن جدا"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,200",
+				"to": "00:00:07,480"
+			},
+			"offsets": {
+				"from": 5200,
+				"to": 7480
+			},
+			"text": " هل سبق أنزر تبريطانيا"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,480",
+				"to": "00:00:09,640"
+			},
+			"offsets": {
+				"from": 7480,
+				"to": 9640
+			},
+			"text": " ميتها تلعب التنس"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,640",
+				"to": "00:00:12,080"
+			},
+			"offsets": {
+				"from": 9640,
+				"to": 12080
+			},
+			"text": " ما الذي تفعله بوقت ثلاغك"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,080",
+				"to": "00:00:14,720"
+			},
+			"offsets": {
+				"from": 12080,
+				"to": 14720
+			},
+			"text": " هواية يجمع الواعب القديمة"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:14,720",
+				"to": "00:00:17,520"
+			},
+			"offsets": {
+				"from": 14720,
+				"to": 17520
+			},
+			"text": " مع زالة لدينا الكثير من الوقت"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,520",
+				"to": "00:00:20,080"
+			},
+			"offsets": {
+				"from": 17520,
+				"to": 20080
+			},
+			"text": " أفكروا أنني أرسلت الرسالة"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,080",
+				"to": "00:00:22,200"
+			},
+			"offsets": {
+				"from": 20080,
+				"to": 22200
+			},
+			"text": " من عقد الاجتماع هنا"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,200",
+				"to": "00:00:24,320"
+			},
+			"offsets": {
+				"from": 22200,
+				"to": 24320
+			},
+			"text": " يسكن عمي في الشقر"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,320",
+				"to": "00:00:26,000"
+			},
+			"offsets": {
+				"from": 24320,
+				"to": 26000
+			},
+			"text": " ما الذي حدث هنا"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,000",
+				"to": "00:00:27,890"
+			},
+			"offsets": {
+				"from": 26000,
+				"to": 27890
+			},
+			"text": " نضع العالم بين يديك"
+		}
+	]
+}
