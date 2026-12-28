@@ -1,0 +1,90 @@
+name: Windows build (6.0.1)
+
+"on":
+  workflow_dispatch:
+  push:
+    branches:
+      - "release/6.0.1-fixed"
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: windows-build-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  windows-release:
+    name: Windows x64 release package
+    runs-on: windows-2022
+    timeout-minutes: 120
+    env:
+      YOUS_REQUIRE_FFMPEG: "1"
+      YOUS_REQUIRE_NATIVE: "1"
+      YOUS_REQUIRE_WHISPER: "1"
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # Binary assets (137 shape PNGs, fonts, icons) are not stored as
+      # loose files in this branch; they ship in the 6.0.1 source zip on
+      # main, unchanged. Restore them before building so the package
+      # contains the exact user-supplied assets.
+      - name: Restore binary assets from source zip on main
+        shell: pwsh
+        run: |
+          git fetch origin main
+          git show origin/main:YOUS-PRO-Studio-6.0.1-work-in-progress.zip > "$env:RUNNER_TEMP\assets.zip"
+          Expand-Archive -LiteralPath "$env:RUNNER_TEMP\assets.zip" -DestinationPath "$env:RUNNER_TEMP\assets-src" -Force
+          foreach ($dir in @('assets', 'build')) {
+            if (Test-Path $dir) { Remove-Item $dir -Recurse -Force }
+            Copy-Item "$env:RUNNER_TEMP\assets-src\$dir" $dir -Recurse
+          }
+          if (Test-Path "$env:RUNNER_TEMP\assets-src\docs\screenshots") {
+            New-Item -ItemType Directory -Force docs | Out-Null
+            Copy-Item "$env:RUNNER_TEMP\assets-src\docs\screenshots" docs/screenshots -Recurse -Force
+          }
+          $shapes = (Get-ChildItem assets/shapes -Recurse -Filter *.png).Count
+          Write-Host "Restored shape PNGs: $shapes"
+          if ($shapes -ne 137) { throw "Expected 137 shape PNGs, restored $shapes" }
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Show tool versions
+        shell: pwsh
+        run: |
+          node --version
+          npm --version
+          python --version
+          cmake --version
+          git --version
+
+      - name: Build and verify Windows package
+        shell: pwsh
+        env:
+          CSC_LINK: ${{ secrets.CSC_LINK }}
+          CSC_KEY_PASSWORD: ${{ secrets.CSC_KEY_PASSWORD }}
+        run: ./scripts/build-windows.ps1
+
+      - name: Upload Windows installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: YOUS-PRO-Studio-6.0.1-windows-x64
+          path: |
+            release/*.exe
+            release/SHA256SUMS.txt
+          if-no-files-found: error
+          retention-days: 14
